@@ -9,3 +9,8 @@ Major Features
 3. Shopping Cart and Wishlist Management
 4. Secure Payment Gateway Integration
 5. Order Tracking and Purchase History
+
+User Registration Module
+New Account Creation: Allows users to sign up using email, phone number, and password.
+Email/OTP Verification: Verifies user identity before activating the account.
+Profile Management: Enables users to save shipping addresses and payment preferences.
